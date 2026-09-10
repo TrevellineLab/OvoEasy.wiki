@@ -113,7 +113,9 @@ The following is a procedural framework for constructing the core of the OvoEasy
 1. Align the [door frame](https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door%20frame%20-%20integrated%20latch.stl) to the [frame](https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Frame/Frame.stl) & secure using:
     - 9 M3 x 0.5 x 16 mm hexagon socket head cap self-tapping screws
 
-<img width="116" height="98" alt="image" src="https://github.com/user-attachments/assets/99aca96d-e437-4114-9baa-054cdad6e35f" />
+<p align="center">
+<img width="126" height="176" alt="image" src="https://github.com/user-attachments/assets/99aca96d-e437-4114-9baa-054cdad6e35f" />
+</p>
 
 > **Note:**
 >
@@ -146,7 +148,9 @@ then place the [latch cap](https://github.com/tanaes/OvoEasy_Assembly/blob/main/
 
 6. Run foam lining along the interior track of the [door](https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door.stl).
 
-<img width="109" height="82" alt="image" src="https://github.com/user-attachments/assets/232f83fb-e1b0-4d19-9fa6-c61c866d3239" />
+<p align="center">
+<img width="126" height="176" alt="image" src="https://github.com/user-attachments/assets/232f83fb-e1b0-4d19-9fa6-c61c866d3239" />
+</p>
 
 7. Add a touch of super glue & insert 1 15 mm metal dowel rod into the each pair of [hinge door pieces](https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_door.stl) (hinge_door).
 
