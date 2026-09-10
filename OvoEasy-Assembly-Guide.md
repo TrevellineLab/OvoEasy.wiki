@@ -27,7 +27,7 @@ Be aware that heating Styrofoam can & will release toxic fumes, so please try to
 
 <img width="70" height="91" alt="image" src="https://github.com/user-attachments/assets/8af161f2-6fe3-4484-a174-804719026d9d" />
 
-> **Note:*
+> **Note:**
 >
 > - We used test tube racks/holders to provide a little more room to align the template frame for tracing the guideline & the tile when cutting.
 
@@ -37,7 +37,9 @@ Be aware that heating Styrofoam can & will release toxic fumes, so please try to
 
 3. Using a Sharpie or similar marker, trace the inside of the template onto the box, creating a guideline to cut.
 
+<p align="center">
 <img width="66" height="95" alt="image" src="https://github.com/user-attachments/assets/f66393e5-80d2-4084-af8a-62a480588241" />
+</p>
 
 > **Note:**
 >
