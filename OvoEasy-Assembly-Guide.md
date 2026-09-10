@@ -25,7 +25,9 @@ Be aware that heating Styrofoam can & will release toxic fumes, so please try to
 
 1. Place the Styrofoam box into the hood, ensuring that the lid of the box is on top, & ensure that the heat wand is plugged in.
 
-<img width="70" height="91" alt="image" src="https://github.com/user-attachments/assets/8af161f2-6fe3-4484-a174-804719026d9d" />
+<p align="center">
+<img width="170" height="191" alt="image" src="https://github.com/user-attachments/assets/8af161f2-6fe3-4484-a174-804719026d9d" />
+</p>
 
 > **Note:**
 >
@@ -33,12 +35,14 @@ Be aware that heating Styrofoam can & will release toxic fumes, so please try to
 
 2. Place the 3D printed template frame aligned with the bottom of the box & centered with the sides, ensuring that the template is taller than it is wide.
 
-<img width="78" height="104" alt="image" src="https://github.com/user-attachments/assets/c303206c-36ac-4d04-8feb-117f11bb467a" />
+<p align="center">
+<img width="170" height="191" alt="image" src="https://github.com/user-attachments/assets/c303206c-36ac-4d04-8feb-117f11bb467a" />
+</p>
 
 3. Using a Sharpie or similar marker, trace the inside of the template onto the box, creating a guideline to cut.
 
 <p align="center">
-<img width="66" height="95" alt="image" src="https://github.com/user-attachments/assets/f66393e5-80d2-4084-af8a-62a480588241" />
+<img width="170" height="191" alt="image" src="https://github.com/user-attachments/assets/f66393e5-80d2-4084-af8a-62a480588241" />
 </p>
 
 > **Note:**
