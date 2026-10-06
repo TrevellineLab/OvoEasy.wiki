@@ -58,19 +58,19 @@
   </tr>
   <tr>
     <td colspan="2">
-      <p>- Styrofoam Box (20″ × 13 ¼″ × 15 ⅝″) </p>
-      <p>- Heat Wand</p>
-      <p>- 3D Printed Template Frame</p>
-      <p>- Tile</p>
-      <p>- Something to prop the frame and tile onto</p>
+      <p> - Styrofoam Box (20″ × 13 ¼″ × 15 ⅝″) </p>
+      <p> - Heat Wand</p>
+      <p> - 3D Printed Template Frame</p>
+      <p> - Tile</p>
+      <p> - Something to prop the frame and tile onto</p>
       <p><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Frame/Frame.stl">3D Printed Frame</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <p>1. Place the <strong>Styrofoam box</strong> into the hood, ensuring that the <em>lid of the box is on top</em>, &amp; ensure that the <strong>heat wand</strong> is plugged in.</p>
-      <p><strong>>Note</strong><strong>:</strong></p>
-      <p>>We used test tube racks/holders to provide a little more room to align the template frame for tracing the guideline &amp; the tile when cutting.</p>
+      <p><strong>Note</strong><strong>:</strong></p>
+      <p> - We used test tube racks/holders to provide a little more room to align the template frame for tracing the guideline &amp; the tile when cutting.</p>
     </td>
     <td>
       <p>
@@ -81,7 +81,7 @@
   </tr>
   <tr>
     <td>
-      <p>Place the <strong>3D printed template</strong> <strong>frame</strong> aligned with the <em>bottom of the box</em> &amp; <em>centered</em> <em>with the sides</em>, ensuring that the template is <em>taller than it is wide</em>.</p>
+      <p>2. Place the <strong>3D printed template</strong> <strong>frame</strong> aligned with the <em>bottom of the box</em> &amp; <em>centered</em> <em>with the sides</em>, ensuring that the template is <em>taller than it is wide</em>.</p>
     </td>
     <td>
       <p>
@@ -92,9 +92,9 @@
   </tr>
   <tr>
     <td>
-      <p>Using a Sharpie or similar marker, <strong>trace</strong> the inside of the template onto the box, creating a guideline to cut.</p>
+      <p>3. Using a Sharpie or similar marker, <strong>trace</strong> the inside of the template onto the box, creating a guideline to cut.</p>
       <p><strong>Note</strong><strong>:</strong></p>
-      <p>Try to keep the line thinner, it will help.</p>
+      <p> - Try to keep the line thinner, it will help.</p>
     </td>
     <td>
       <p>
@@ -105,10 +105,10 @@
   </tr>
   <tr>
     <td>
-      <p>Align the <strong>tile</strong> with the side of the guideline that supports <em>your dominate hand</em>.</p>
+      <p>4. Align the <strong>tile</strong> with the side of the guideline that supports <em>your dominate hand</em>.</p>
       <p><strong>Note</strong><strong>:</strong></p>
-      <p>The boxes are <em>tapered</em>, meaning you will have to pay attention to ensure that the tile is fully aligned with the guideline.</p>
-      <p>Once in place, push the tile into the box to ensure that it remains in place.</p>
+      <p> - The boxes are <em>tapered</em>, meaning you will have to pay attention to ensure that the tile is fully aligned with the guideline.</p>
+      <p> - Once in place, push the tile into the box to ensure that it remains in place.</p>
     </td>
     <td>
       <p>
@@ -119,10 +119,10 @@
   </tr>
   <tr>
     <td>
-      <p><strong>Heat the wand</strong> by holding in the trigger, ensuring that let it heat for <em>at least 10 seconds</em> (or until the wand is smoking) &amp;, using the <strong>tile as a physical guide</strong>, begin the cut.</p>
+      <p><strong>5. Heat the wand</strong> by holding in the trigger, ensuring that let it heat for <em>at least 10 seconds</em> (or until the wand is smoking) &amp;, using the <strong>tile as a physical guide</strong>, begin the cut.</p>
       <p><strong>Note</strong><strong>:</strong></p>
-      <p>How hot the wand is what determines how quickly you’re going to make the cut, so it is important to ensure that it is hot enough.</p>
-      <p>You MUST keep your hand as still as possible, while also ensuring that you keep your hand straight!</p>
+      <p> - How hot the wand is what determines how quickly you’re going to make the cut, so it is important to ensure that it is hot enough.</p>
+      <p> - You MUST keep your hand as still as possible, while also ensuring that you keep your hand straight!</p>
     </td>
     <td>
       <p>
@@ -133,7 +133,7 @@
   </tr>
   <tr>
     <td>
-      <p>Once one side is cut, <em>flip the box</em> &amp; cut the line aligned with your <em>dominate hand</em>;  rinse &amp; repeat until all sides are complete.</p>
+      <p>6. Once one side is cut, <em>flip the box</em> &amp; cut the line aligned with your <em>dominate hand</em>;  rinse &amp; repeat until all sides are complete.</p>
     </td>
     <td>
       <p>-</p>
@@ -141,7 +141,7 @@
   </tr>
   <tr>
     <td>
-      <p>For the corners, cut diagonally into the box and drag the wand into the cutout Styrofoam, NOT into the box itself! Then, clean the edges up as best as you can.</p>
+      <p>7. For the corners, cut diagonally into the box and drag the wand into the cutout Styrofoam, NOT into the box itself! Then, clean the edges up as best as you can.</p>
     </td>
     <td>
       <p>-</p>
@@ -149,10 +149,10 @@
   </tr>
   <tr>
     <td>
-      <p>Finally, test fit the 3D printed frame.</p>
+      <p>8. Finally, test fit the 3D printed frame.</p>
       <p><strong>Note</strong><strong>:</strong></p>
-      <p>The frame should have a very tight, cumbersome fit, so don’t be worried you need to use a bit of force.</p>
-      <p>Do NOT remove the frame by the middle or you could break it.</p>
+      <p> - The frame should have a very tight, cumbersome fit, so don’t be worried you need to use a bit of force.</p>
+      <p> - Do NOT remove the frame by the middle or you could break it.</p>
     </td>
     <td>
       <p>
@@ -200,14 +200,14 @@
   </tr>
   <tr>
     <td colspan="2">
-      <p><strong>13</strong> M3 x 0.5 x 16 mm hexagon socket self-tapping screws</p>
-      <p><strong>1</strong><em> </em>xx mm shoulder screw</p>
-      <p><strong>2</strong> 15 mm metal dowel rods</p>
-      <p><strong>1</strong> 30 mm metal dowel rod</p>
-      <p><strong>1</strong> set of small, metal ball bearings</p>
-      <p><strong>1 </strong>xx mm flanged bushing</p>
-      <p><strong>2 </strong>bushings</p>
-      <p>Foam chord</p>
+      <p> - <strong>13</strong> M3 x 0.5 x 16 mm hexagon socket self-tapping screws</p>
+      <p> - <strong>1</strong><em> </em>xx mm shoulder screw</p>
+      <p> - <strong>2</strong> 15 mm metal dowel rods</p>
+      <p> - <strong>1</strong> 30 mm metal dowel rod</p>
+      <p> - <strong>1</strong> set of small, metal ball bearings</p>
+      <p> - <strong>1 </strong>xx mm flanged bushing</p>
+      <p> - <strong>2 </strong>bushings</p>
+      <p> - Foam chord</p>
     </td>
   </tr>
   <tr>
@@ -217,14 +217,14 @@
   </tr>
   <tr>
     <td colspan="2">
-      <p><strong>1 </strong><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Frame/Frame.stl">frame</a></p>
-      <p><strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door%20frame%20-%20integrated%20latch.stl">door frame</a></p>
-      <p><strong>2</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_door.stl">hinge door pieces</a><strong> </strong>(<em>hinge_door)</em></p>
-      <p><strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door.stl">door</a></p>
-      <p><strong>2</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl">door frame hinge pieces</a><strong> </strong>(<em>hinge_frame)</em></p>
-      <p><strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Catch.stl">catch</a></p>
-      <p><strong>1</strong><em> </em><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl">latch</a></p>
-      <p><strong>1</strong><em> </em><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20bolt%20cap.stl">latch cap</a></p>
+      <p> - <strong>1 </strong><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Frame/Frame.stl">frame</a></p>
+      <p> - <strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door%20frame%20-%20integrated%20latch.stl">door frame</a></p>
+      <p> - <strong>2</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_door.stl">hinge door pieces</a><strong> </strong>(<em>hinge_door)</em></p>
+      <p> - <strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door.stl">door</a></p>
+      <p> - <strong>2</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl">door frame hinge pieces</a><strong> </strong>(<em>hinge_frame)</em></p>
+      <p> - <strong>1</strong> <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Catch.stl">catch</a></p>
+      <p> - <strong>1</strong><em> </em><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl">latch</a></p>
+      <p> - <strong>1</strong><em> </em><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20bolt%20cap.stl">latch cap</a></p>
     </td>
   </tr>
   <tr>
@@ -234,7 +234,7 @@
   </tr>
   <tr>
     <td>
-      <p>Insert a <em>bushing</em> &amp; an <em>M3 plastic washer</em> into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl"><strong>door frame hinge pieces</strong></a> inserts.</p>
+      <p>1. Insert a <em>bushing</em> &amp; an <em>M3 plastic washer</em> into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl"><strong>door frame hinge pieces</strong></a> inserts.</p>
     </td>
     <td>
       <p>
@@ -253,10 +253,10 @@
   </tr>
   <tr>
     <td>
-      <p>On the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door%20frame%20-%20integrated%20latch.stl"><strong>door frame</strong></a>, insert the 2 <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl"><strong>hinge-frame pieces</strong></a> into the cutouts &amp; secure them using:</p>
-      <p><strong>4</strong><em> </em><em>M3 x 0.5 x 16 mm hexagon socket screws</em></p>
+      <p>2. On the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/Door%20frame%20-%20integrated%20latch.stl"><strong>door frame</strong></a>, insert the 2 <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/hinge_frame.stl"><strong>hinge-frame pieces</strong></a> into the cutouts &amp; secure them using:</p>
+      <p> - <strong>4</strong><em> </em><em>M3 x 0.5 x 16 mm hexagon socket screws</em></p>
       <p><strong>Note</strong><strong>:</strong></p>
-      <p>This should be completed on the left side of the frame.</p>
+      <p> - This should be completed on the left side of the frame.</p>
     </td>
     <td>
       <p>
@@ -271,7 +271,7 @@
   </tr>
   <tr>
     <td>
-      <p>Assemble the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl"><strong>latch</strong></a> by first placing the sandwiched barring into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20bolt%20cap.stl"><strong>latch cap</strong></a> &amp; then inserting a flanged bushing into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl"><strong>latch</strong></a><strong> </strong>itself.</p>
+      <p>3. Assemble the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl"><strong>latch</strong></a> by first placing the sandwiched barring into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20bolt%20cap.stl"><strong>latch cap</strong></a> &amp; then inserting a flanged bushing into the <a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Door_Module/latch%20-%20latch%20dog.stl"><strong>latch</strong></a><strong> </strong>itself.</p>
     </td>
     <td>
       <p>
