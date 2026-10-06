@@ -58,19 +58,19 @@
   </tr>
   <tr>
     <td colspan="2">
-      <p>Styrofoam Box (20″ × 13 ¼″ × 15 ⅝″) </p>
-      <p>Heat Wand</p>
-      <p>3D Printed Template Frame</p>
-      <p>Tile</p>
-      <p>Something to prop the frame and tile onto</p>
+      <p>- Styrofoam Box (20″ × 13 ¼″ × 15 ⅝″) </p>
+      <p>- Heat Wand</p>
+      <p>- 3D Printed Template Frame</p>
+      <p>- Tile</p>
+      <p>- Something to prop the frame and tile onto</p>
       <p><a href="https://github.com/tanaes/OvoEasy_Assembly/blob/main/STLs/Frame/Frame.stl">3D Printed Frame</a></p>
     </td>
   </tr>
   <tr>
     <td>
-      <p>Place the <strong>Styrofoam box</strong> into the hood, ensuring that the <em>lid of the box is on top</em>, &amp; ensure that the <strong>heat wand</strong> is plugged in.</p>
-      <p><strong>Note</strong><strong>:</strong></p>
-      <p>We used test tube racks/holders to provide a little more room to align the template frame for tracing the guideline &amp; the tile when cutting.</p>
+      <p>1. Place the <strong>Styrofoam box</strong> into the hood, ensuring that the <em>lid of the box is on top</em>, &amp; ensure that the <strong>heat wand</strong> is plugged in.</p>
+      <p><strong>>Note</strong><strong>:</strong></p>
+      <p>>We used test tube racks/holders to provide a little more room to align the template frame for tracing the guideline &amp; the tile when cutting.</p>
     </td>
     <td>
       <p>
